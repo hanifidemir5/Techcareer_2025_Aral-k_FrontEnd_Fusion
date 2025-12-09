@@ -1,0 +1,26 @@
+{
+  "name": "techcareer_2025_aralik_frontend_fusion",
+  "version": "1.0.0",
+  "description": "```sh",
+  "main": "template.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hanifidemir5/Techcareer_2025_Aral-k_FrontEnd_Fusion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hanifidemir5/Techcareer_2025_Aral-k_FrontEnd_Fusion/issues"
+  },
+  "homepage": "https://github.com/hanifidemir5/Techcareer_2025_Aral-k_FrontEnd_Fusion#readme",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "ejs": "^3.1.10",
+    "expess": "^0.0.1-security",
+    "express-session": "^1.18.2"
+  }
+}
